@@ -1,0 +1,222 @@
+{
+    "projects": {
+        "0B21542A-4518-2BA3-33AE-71765B96033A": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [
+                "4E801BF4-01C2-5C49-0595-08FA431D4135",
+                "4E9A6BD7-3003-4C43-47EA-03AF246065BB",
+                "4ED80993-5DDE-4636-4573-271F0B610C78"
+            ],
+            "dependents": [],
+            "name": "Gameplay",
+            "property-lib": false,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": true
+        },
+        "4E801BF4-01C2-5C49-0595-08FA431D4135": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [],
+            "dependents": [
+                "0B21542A-4518-2BA3-33AE-71765B96033A"
+            ],
+            "name": "Render",
+            "property-lib": true,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": false
+        },
+        "4E9A6BD7-3003-4C43-47EA-03AF246065BB": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [],
+            "dependents": [
+                "0B21542A-4518-2BA3-33AE-71765B96033A"
+            ],
+            "name": "Engine",
+            "property-lib": true,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": false
+        },
+        "4ED80993-5DDE-4636-4573-271F0B610C78": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [],
+            "dependents": [
+                "0B21542A-4518-2BA3-33AE-71765B96033A"
+            ],
+            "name": "Core",
+            "property-lib": true,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": false
+        },
+
+        "A1B2C3D4-1111-2222-3333-444444444444": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+          "dependencies": [
+            "4ED80993-5DDE-4636-4573-271F0B610C78",
+            "4E9A6BD7-3003-4C43-47EA-03AF246065BB",
+            "4E801BF4-01C2-5C49-0595-08FA431D4135",
+            "9A2B3C4D-AAAA-BBBB-CCCC-000011112222"
+          ],
+            "dependents": [],
+            "name": "Server",
+            "property-lib": false,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": true
+        },
+
+        "B1C2D3E4-5555-6666-7777-888888888888": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [
+                "4ED80993-5DDE-4636-4573-271F0B610C78",
+                "4E9A6BD7-3003-4C43-47EA-03AF246065BB",
+                "4E801BF4-01C2-5C49-0595-08FA431D4135",
+                "9A2B3C4D-AAAA-BBBB-CCCC-000011112222"
+            ],
+            "dependents": [],
+            "name": "Client",
+            "property-lib": false,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": true
+        },
+
+        "9A2B3C4D-AAAA-BBBB-CCCC-000011112222": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [
+                    "$(SolutionDir)../../ProjetMoteur/libs/J-SON/include"
+                ],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [
+                "4ED80993-5DDE-4636-4573-271F0B610C78",
+                "4E9A6BD7-3003-4C43-47EA-03AF246065BB",
+                "4E801BF4-01C2-5C49-0595-08FA431D4135"
+            ],
+            "dependents": [
+                "B1C2D3E4-5555-6666-7777-888888888888",
+                "A1B2C3D4-1111-2222-3333-444444444444"
+            ],
+            "name": "NetWork",
+            "property-lib": true,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": false
+        }
+    },
+    "projects_name_to_guid": {
+        "Core": "4ED80993-5DDE-4636-4573-271F0B610C78",
+        "Engine": "4E9A6BD7-3003-4C43-47EA-03AF246065BB",
+        "Gameplay": "0B21542A-4518-2BA3-33AE-71765B96033A",
+        "Render": "4E801BF4-01C2-5C49-0595-08FA431D4135",
+        "Server": "A1B2C3D4-1111-2222-3333-444444444444",
+        "Client": "B1C2D3E4-5555-6666-7777-888888888888",
+        "NetWork": "9A2B3C4D-AAAA-BBBB-CCCC-000011112222"
+    },
+    "solution_guid": "4E3E543C-0E1E-0456-5FC2-56334FF425E6",
+    "solution_name": "ProjetMoteur",
+    "startup_project": "",
+    "version": "2.0"
+}
